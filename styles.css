@@ -1720,3 +1720,13 @@ main section h2:hover .paw-trail i:last-child,
 }
 
 .project-role { color: #6d438a; font-weight: 600; }
+
+/* Square portrait gallery with a closer crop for the opening photo. */
+.profile-photo-container,
+.profile-photo {
+    border-radius: 12px;
+}
+.profile-photo.portrait-purple {
+    object-fit: cover;
+    object-position: 50% 22%;
+}
