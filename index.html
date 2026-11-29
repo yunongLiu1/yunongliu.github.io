@@ -113,11 +113,15 @@
                 <div class="news-scroll" role="region" aria-labelledby="news-heading" tabindex="0">
                     <ul class="news-list">
                         <li><time datetime="2026-11">Nov 2026</time><span><a href="https://research.nvidia.com/labs/gear/gr00t-2/">GR00T 2</a> is here: robot foundation world-action models for generalization, dexterity, and adaptation. <a href="https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf">Read the whitepaper.</a></span></li>
-                        <li><time datetime="2026-10">Oct 2026</time><span><a href="https://red-fairy.github.io/SceneRig/">SceneRig</a> accepted at the CoRL 2026 Workshop on Agentic Robotics. <a href="https://arxiv.org/abs/2610.28585">Paper</a> and <a href="https://github.com/Red-Fairy/SceneRig">code</a> are available.</span></li>
+                        <li><time datetime="2026-10">Oct 2026</time><span><a href="https://red-fairy.github.io/SceneRig/">SceneRig</a> accepted at the CoRL 2026 Workshop on Agentic Robotics; also in submission to ICLR 2027. <a href="https://arxiv.org/abs/2610.28585">Paper</a> and <a href="https://github.com/Red-Fairy/SceneRig">code</a> are available.</span></li>
                         <li><time datetime="2026-09">Sep 2026</time><span>Joined NVIDIA GEAR Lab as a Research Scientist, working with Jim Fan and Yuke Zhu on multimodal foundation models and robotics.</span></li>
                         <li><time datetime="2026-07">Jul 2026</time><span>Introduced <a href="https://x.com/LumaLabsAI/status/2082813292335046837">Layering</a> at Luma: turning generated images into editable raster, text, and vector layers.</span></li>
                         <li><time datetime="2026-03">Mar 2026</time><span><a href="https://lumalabs.ai/uni-1">Uni-1</a> launched: Luma's unified multimodal model for language and image understanding, reasoning, and generation.</span></li>
+                        <li><time datetime="2026">2026</time><span><a href="https://arxiv.org/abs/2511.21025">CaptionQA: Is Your Caption as Useful as the Image Itself?</a> accepted at CVPR 2026, evaluating captions by their usefulness for downstream tasks.</span></li>
                         <li><time datetime="2025-09">Sep 2025</time><span><a href="https://lumalabs.ai/ray">Ray3</a> launched, bringing controllable video generation, character references, keyframes, and HDR.</span></li>
+                        <li><time datetime="2025">2025</time><span><a href="https://arxiv.org/abs/2507.09082">Taming generative video models for zero-shot optical flow extraction</a> accepted at NeurIPS 2025.</span></li>
+                        <li><time datetime="2024">2024</time><span><a href="https://arxiv.org/abs/2411.11409">IKEA Manuals at Work</a> accepted at the NeurIPS 2024 Datasets and Benchmarks Track, connecting assembly instructions with 4D grounding in videos.</span></li>
+                        <li><time datetime="2022">2022</time><span><a href="https://infodemiology.jmir.org/2022/2/e38756">COVID-19 Misinformation Detection</a> published in JMIR Infodemiology.</span></li>
                     </ul>
                 </div>
             </div>
@@ -144,6 +148,18 @@
                                 <li><strong>Agentic control:</strong> Integrate with frontier reasoning agents for task planning, error recovery, and safety monitoring.</li>
                             </ul>
                             <p>The release includes tools for agents, simulation, annotation, and hardware, plus 100,000 hours of human video. Model weights and X-Adapt recipes are planned for December 2026.</p>
+                            <figure class="work-demo" id="dexter-sorting">
+                                <video controls muted loop playsinline preload="none" poster="images/model-releases/dexter-sorting.jpg" aria-label="GR00T 2 WAM API on Dexter: sorting demo">
+                                    <source src="images/model-releases/dexter-sorting.mp4" type="video/mp4">
+                                    <a href="images/model-releases/dexter-sorting.mp4">Watch the Dexter sorting demo</a>
+                                </video>
+                                <figcaption>
+                                    <span class="work-demo-label">WAM API · GR00T 2</span>
+                                    <strong>WAM API on Dexter</strong>
+                                    <p>I was responsible for the WAM API on Dexter, letting reasoning agents guide robot actions through language and visual targets.</p>
+                                    <a href="https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf#page=102">Visual steering · Whitepaper &sect; G.2 &rarr;</a>
+                                </figcaption>
+                            </figure>
                             <p class="model-release-links">
                                 <a href="https://research.nvidia.com/labs/gear/gr00t-2/" target="_blank" rel="noopener noreferrer">Project Page</a> /
                                 <a href="https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf" target="_blank" rel="noopener noreferrer">Whitepaper</a> /
@@ -164,7 +180,7 @@
                         </div>
                         <div class="model-release-content">
                             <h3>Layering <span class="lyr-count" id="lyr-count"></span></h3>
-                            <p class="model-release-date">July 2026</p>
+                            <p class="model-release-date">July 2026 · <strong class="project-role">Project Lead</strong></p>
                             <p>Layering turns a flat generated image into editable raster, text, and vector layers, structured enough for people and agents to inspect, revise, verify, and rebuild across multiple turns.</p>
                             <ul class="contribution-list">
                                 <li>Led research and system development for Layering, from structured visual generation to multi-turn editing and evaluation.</li>
@@ -185,7 +201,7 @@
                         </div>
                         <div class="model-release-content">
                             <h3><a href="https://lumalabs.ai/uni-1" target="_blank" rel="noopener noreferrer">Uni-1</a></h3>
-                            <p class="model-release-date">March 2026</p>
+                            <p class="model-release-date">March 2026 · <strong class="project-role">Core Contributor</strong></p>
                             <p>Uni-1 is Luma's unified multimodal model for interleaved language and image understanding, reasoning, and generation.</p>
                             <ul class="contribution-list">
                                 <li>Contributed to reinforcement learning, data, and evaluation experiments for Uni-1, with a focus on OCR rewards and the effects of caption and training data choices.</li>
@@ -205,7 +221,7 @@
                         </div>
                         <div class="model-release-content">
                             <h3><a href="https://lumalabs.ai/ray" target="_blank" rel="noopener noreferrer">Ray3</a></h3>
-                            <p class="model-release-date">September 2025</p>
+                            <p class="model-release-date">September 2025 · <strong class="project-role">Core Contributor</strong></p>
                             <p>Ray3 is Luma's video generation model, supporting controllable video-to-video generation, character references, keyframes, and HDR.</p>
                             <ul class="contribution-list">
                                 <li>Built Ray3's experimental post-training workflow, integrating video sampling, reward modeling, and held-out evaluation to study reinforcement learning for video generation.</li>
@@ -242,7 +258,7 @@
                             <p>Rundong Luo, <b>Yunong Liu</b>*, Di Cao*, Matthew Tancik, Shyamal Buch, Colton Stearns, Wenqi Xian.</p>
                             <p>(*equal contribution)</p>
                             <div>
-                                <span class="venue"><i>CoRL 2026 Workshop on Agentic Robotics</i></span> /
+                                <span class="venue"><i>CoRL 2026 Workshop on Agentic Robotics · ICLR 2027 (in submission)</i></span> /
                                 <span class="tag"><a href="https://arxiv.org/abs/2610.28585">Paper (arXiv)</a></span> /
                                 <span class="tag"><a href="https://red-fairy.github.io/SceneRig/">Project Page</a></span> /
                                 <span class="tag"><a href="https://red-fairy.github.io/SceneRig/slides/">Slides</a></span> /

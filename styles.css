@@ -1684,3 +1684,39 @@ main section h2:hover .paw-trail i:last-child,
     .news-scroll { max-height: 280px; padding: 0 14px; }
     .news-list li { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* Personal contribution within the GR00T 2 project. */
+.work-demo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+    margin: 18px 0;
+    padding: 12px;
+    border: 1px solid rgba(51, 29, 65, 0.15);
+    border-radius: 12px;
+    background: #faf8fc;
+}
+.work-demo video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #111;
+}
+.work-demo-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #6d438a;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+.work-demo figcaption > strong { display: block; color: #33213f; }
+.work-demo figcaption p { margin: 5px 0 8px; color: #555; font-size: 0.85rem; line-height: 1.5; }
+.work-demo figcaption a { font-size: 0.8rem; }
+@media (max-width: 600px) {
+    .work-demo { grid-template-columns: 1fr; gap: 12px; }
+}
+
+.project-role { color: #6d438a; font-weight: 600; }
