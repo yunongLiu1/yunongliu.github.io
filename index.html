@@ -213,8 +213,12 @@
 
         <section id="publications">
             <div class="container">
-                <h2>Selected Publications</h2>
-                <div class="publication-list">
+                <h2>Publications</h2>
+                <div class="publication-filters" role="group" aria-label="Filter publications" hidden>
+                    <button type="button" data-publication-filter="selected" aria-pressed="true" aria-controls="publication-list">Selected</button>
+                    <button type="button" data-publication-filter="all" aria-pressed="false" aria-controls="publication-list">All</button>
+                </div>
+                <div class="publication-list" id="publication-list">
                     <div class="publication-item">
                         <div class="publication-gif">
                             <video controls muted playsinline preload="none" poster="images/Robota-RSI/video-poster.jpg" aria-label="Robota-RSI overview video shared by Yunong Liu on X" style="width:100%; height:auto;">
@@ -366,7 +370,7 @@
                             </p>
                         </div>
                     </div>
-                    <div class="publication-item">
+                    <div class="publication-item" data-selected="false">
                         <div class="publication-gif">
                             <img src="images/covid_misinfo.png" alt="COVID-19 Misinformation Detection">
                         </div>
@@ -446,6 +450,24 @@
     </button>
 
     <script>
+        // Keep the complete bibliography available without JavaScript.
+        const publicationFilters = document.querySelector('.publication-filters');
+        const publicationButtons = publicationFilters.querySelectorAll('button');
+        const publications = document.querySelectorAll('#publication-list .publication-item');
+        function filterPublications(filter) {
+            publicationButtons.forEach(button => {
+                button.setAttribute('aria-pressed', String(button.dataset.publicationFilter === filter));
+            });
+            publications.forEach(paper => {
+                paper.hidden = filter === 'selected' && paper.dataset.selected === 'false';
+            });
+        }
+        publicationButtons.forEach(button => {
+            button.addEventListener('click', () => filterPublications(button.dataset.publicationFilter));
+        });
+        filterPublications('selected');
+        publicationFilters.hidden = false;
+
         // Profile photo auto-cycling
         const profilePhotos = document.querySelectorAll('.profile-photo');
         let currentIndex = 0;

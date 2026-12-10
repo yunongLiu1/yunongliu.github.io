@@ -1730,3 +1730,31 @@ main section h2:hover .paw-trail i:last-child,
     object-fit: cover;
     object-position: 50% 22%;
 }
+
+/* Publication filters */
+.publication-filters {
+    display: flex;
+    gap: 8px;
+    margin: -0.5rem 0 1.5rem;
+}
+.publication-filters[hidden],
+.publication-item[hidden] { display: none; }
+.publication-filters button {
+    padding: 7px 18px;
+    border: 1px solid #d9cbe3;
+    border-radius: 999px;
+    background: transparent;
+    color: #6d438a;
+    font: inherit;
+    cursor: pointer;
+}
+.publication-filters button[aria-pressed="true"] {
+    background: #6d438a;
+    border-color: #6d438a;
+    color: white;
+}
+.publication-filters button:hover { border-color: #6d438a; }
+.publication-filters button:focus-visible {
+    outline: 2px solid #6d438a;
+    outline-offset: 3px;
+}
