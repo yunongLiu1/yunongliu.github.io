@@ -1758,3 +1758,11 @@ main section h2:hover .paw-trail i:last-child,
     outline: 2px solid #6d438a;
     outline-offset: 3px;
 }
+
+.chinese-name {
+    display: inline-block;
+    font-size: 0.65em;
+    font-weight: 400;
+    white-space: nowrap;
+    vertical-align: baseline;
+}
